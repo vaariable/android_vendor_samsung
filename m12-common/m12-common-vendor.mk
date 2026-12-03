@@ -6,6 +6,9 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/samsung/m12-common
 
 PRODUCT_COPY_FILES += \
+    vendor/samsung/m12-common/proprietary/vendor/lib64/libprotobuf-cpp-full-21.7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-full-21.7.so \
+    vendor/samsung/m12-common/proprietary/vendor/lib/libteecl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libteecl.so \
+    vendor/samsung/m12-common/proprietary/vendor/lib64/libteecl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libteecl.so \
     vendor/samsung/m12-common/proprietary/vendor/bin/hw/gps.sh:$(TARGET_COPY_OUT_VENDOR)/bin/hw/gps.sh \
     vendor/samsung/m12-common/proprietary/vendor/etc/audio_board_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_board_info.xml \
     vendor/samsung/m12-common/proprietary/vendor/etc/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml \
@@ -124,10 +127,9 @@ PRODUCT_PACKAGES += \
     libspatializerparamstorage \
     libstagefrighthw \
     libsynaFpSensorTestNwd \
-    libteecl \
     libuniapi \
     libuniplugin \
-    libuuid \
+    libuuid_samsung \
     libOMX.Exynos.AVC.Decoder \
     libOMX.Exynos.AVC.Encoder \
     libOMX.Exynos.HEVC.Decoder \
@@ -149,13 +151,13 @@ PRODUCT_PACKAGES += \
     libalsautils_sec \
     libaudio-ril \
     libaudioparamupdate \
-    libaudioroute.exynos850 \
+    libaudiorou85 \
     libdatamod \
     liblastaboxmsg \
     liboemcrypto \
     libprofileparamstorage \
     libstagefright_soft_gsmdec_vendor \
-    libtinyalsa.exynos850 \
+    libtinyal85 \
     libwvhidl \
     android.hardware.gnss@2.1-impl \
     android.hardware.graphics.allocator@4.0-impl \
@@ -164,7 +166,6 @@ PRODUCT_PACKAGES += \
     libSemTelephonyProps \
     libengmode_client \
     libkeymaster_helper \
-    libprotobuf-cpp-full-21.7 \
     libril_sem \
     libsec-ril \
     libskeymaster4device \

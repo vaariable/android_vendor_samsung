@@ -753,25 +753,6 @@ cc_prebuilt_library_shared {
 	soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "libteecl",
-	owner: "samsung",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm: {
-			srcs: ["proprietary/vendor/lib/libteecl.so"],
-		},
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libteecl.so"],
-		},
-	},
-	compile_multilib: "both",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "libuniapi",
@@ -814,7 +795,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libuuid",
+	name: "libuuid_samsung",
+	stem: "libuuid",
 	owner: "samsung",
 	strip: {
 		none: true,
@@ -1239,8 +1221,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libaudioroute.exynos850",
-	stem: "libaudioroute",
+	name: "libaudiorou85",
 	owner: "samsung",
 	strip: {
 		none: true,
@@ -1343,8 +1324,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libtinyalsa.exynos850",
-	stem: "libtinyalsa",
+	name: "libtinyal85",
 	owner: "samsung",
 	strip: {
 		none: true,
@@ -1499,22 +1479,6 @@ cc_prebuilt_library_shared {
 	soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-	name: "libprotobuf-cpp-full-21.7",
-	owner: "samsung",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libprotobuf-cpp-full-21.7.so"],
-		},
-	},
-	compile_multilib: "64",
-	check_elf_files: false,
-	prefer: true,
-	soc_specific: true,
-}
 
 cc_prebuilt_library_shared {
 	name: "libril_sem",
