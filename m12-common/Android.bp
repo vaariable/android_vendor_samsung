@@ -2027,3 +2027,20 @@ install_symlink {
 	symlink_target: "/vendor/lib64/egl/libGLES_mali.so",
 }
 
+
+cc_prebuilt_library_shared {
+	name: "libcryptx",
+	owner: "samsung",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcryptx.so"],
+		},
+	},
+	compile_multilib: "64",
+	check_elf_files: false,
+	prefer: true,
+	soc_specific: true,
+}
